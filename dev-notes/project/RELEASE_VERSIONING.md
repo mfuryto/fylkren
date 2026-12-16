@@ -55,6 +55,8 @@ Publishing the verified stable tags, GitHub Release and artifacts remains a sepa
 
 ## Public release procedure
 
+Standing owner instruction (2026-12-16): every version update includes completion of this procedure through publication of the GitHub Release, not only a version-file change or branch push. Publication is authorized as part of the requested version update. Keep all verification, signed-tag and immutable-artifact requirements; report any blocking gate explicitly rather than presenting an unpublished version as released.
+
 For every public release from `v1.0.0` onward:
 
 1. Prepare the intended stable product version and changelog on `staging` with `pnpm run release:set-version MAJOR.MINOR.PATCH`, and move the relevant `Unreleased` entries beneath a dated version heading.
