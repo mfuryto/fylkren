@@ -4,6 +4,10 @@ This file records durable, user-visible release changes. Detailed implementation
 
 ## Unreleased
 
+## 1.0.1 - 2026-12-16
+
+- Require Microsoft.Bcl.Cryptography 10.0.16 to address CVE-2026-128145 (GHSA-jhxf-6qff-p2jg) and restore the C# security-analysis build without disabling NuGet vulnerability checks.
+
 - Harden structured-document links, offline Markdown rendering and request-derived security-log fields after the first public CodeQL review; record signed-federation and isolated browser-harness false positives with explicit rationale.
 - Enable Dependabot malware alerts without enabling automated security-update pull requests, and retain the setting in the repository hardening tool.
 

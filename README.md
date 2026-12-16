@@ -7,7 +7,7 @@
 <p align="center"><strong>Self-hosted, multilingual and AI-assisted operational task and mission management.</strong></p>
 
 <p align="center">
-  <code>VERSION 1.0.0</code> · <code>SELF-HOSTED</code> · <code>19 LANGUAGES</code> · <code>OPTIONAL AI</code> · <code>AIR-GAPPED READY</code>
+  <code>VERSION 1.0.1</code> · <code>SELF-HOSTED</code> · <code>19 LANGUAGES</code> · <code>OPTIONAL AI</code> · <code>AIR-GAPPED READY</code>
 </p>
 
 <p align="center">
